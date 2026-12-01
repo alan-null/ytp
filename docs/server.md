@@ -26,7 +26,7 @@ If the repository is private, downloads need a token: use a fine-grained persona
 
 ```bash
 export GH_TOKEN=<token>
-gh release download --repo alan-null/YT-DLP-Proxy -p "ytp-linux-x64.tar.gz" -p SHA256SUMS
+gh release download --repo alan-null/ytp -p "ytp-linux-x64.tar.gz" -p SHA256SUMS
 ```
 
 ```bash
